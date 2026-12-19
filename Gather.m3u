@@ -28,11 +28,26 @@ http://58.17.134.3:8003/udp/225.0.4.102:7980
 #EXTINF:-1 group-title="4K频道",深圳卫视4K
 http://58.17.134.3:8003/udp/225.0.4.101:7980
 
+#EXTINF:-1 group-title="4K频道",辽宁卫视4K
+http://58.17.134.3:8003/udp/225.0.4.115:7980
+
 #EXTINF:-1 group-title="4K频道",山东卫视4K
 http://58.17.134.3:8003/udp/225.0.4.106:7980
 
+#EXTINF:-1 group-title="4K频道",天津卫视4K
+http://58.17.134.3:8003/udp/225.0.4.118:7980
+
+#EXTINF:-1 group-title="4K频道",重庆卫视4K
+http://58.17.134.3:8003/udp/225.0.4.116:7980
+
 #EXTINF:-1 group-title="4K频道",四川卫视4K
 http://58.17.134.3:8003/udp/225.0.4.108:7980
+
+#EXTINF:-1 group-title="4K频道",贵州卫视4K
+http://58.17.134.3:8003/udp/225.0.4.114:7980
+
+#EXTINF:-1 group-title="4K频道",江西卫视4K
+http://58.17.134.3:8003/udp/225.0.4.117:7980
 
 #EXTINF:-1 group-title="4K频道",广东4K超高清
 http://denghao.net:4022/udp/239.77.0.244:5146
@@ -463,6 +478,7 @@ http://zmgd.zyrnet.com:8888/hls/109/index.m3u8
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 
 #EXTINF:-1 tvg-id="翡翠台" group-title="港澳台",翡翠台
+http://120.198.84.146:9901/tsfile/live/1020_1.m3u8
 http://112.92.129.96:9898/hls/91/index.m3u8
 https://cdn3.indevs.in/stream/tvb/fct/
 
@@ -472,6 +488,7 @@ https://cdn3.indevs.in/stream/tvb/fct/
 http://112.92.129.96:9898/hls/110/index.m3u8
 
 #EXTINF:-1 group-title="港澳台",无线新闻台
+https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1795397698~exp=1797989698~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/%2A~hmac=dd50e06e7cda9e4873575648bb38f7be58f19102347eee317812bc4b92f70eef&p=3000
 
 #EXTINF:-1 group-title="港澳台",TVBPLUS
 https://cdn3.indevs.in/stream/tvb/tvbp/
