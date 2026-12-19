@@ -2,52 +2,49 @@
 
 
 #EXTINF:-1 group-title="4K频道",湖南卫视4K
-http://58.17.134.3:8003/udp/225.0.4.107:7980
+http://denghao.net:4022/udp/239.77.0.56:5146
 
 #EXTINF:-1 group-title="4K频道",江苏卫视4K
-http://58.17.134.3:8003/udp/225.0.4.104:7980
+http://denghao.net:4022/udp/239.77.0.57:5146
 
 #EXTINF:-1 group-title="4K频道",浙江卫视4K
-http://58.17.134.3:8003/udp/225.0.4.105:7980
+http://denghao.net:4022/udp/239.77.0.58:5146
 
 #EXTINF:-1 group-title="4K频道",东方卫视4K
-http://58.17.134.3:8003/udp/225.0.4.103:7980
+http://denghao.net:4022/udp/239.77.0.59:5146
 
 #EXTINF:-1 group-title="4K频道",北京卫视4K
-http://58.17.134.3:8003/udp/225.0.4.122:7980
-
-#EXTINF:-1 group-title="4K频道",翡翠台4K
-
+http://denghao.net:4022/udp/239.77.1.13:5146
 
 #EXTINF:-1 group-title="4K频道",北京IPTV4K
 http://home.airengine.net:9003/rtp/228.1.1.123:8001
 
 #EXTINF:-1 group-title="4K频道",广东卫视4K
-http://58.17.134.3:8003/udp/225.0.4.102:7980
+http://denghao.net:4022/udp/239.77.0.66:5146
 
 #EXTINF:-1 group-title="4K频道",深圳卫视4K
-http://58.17.134.3:8003/udp/225.0.4.101:7980
+http://denghao.net:4022/udp/239.77.1.14:5146
 
 #EXTINF:-1 group-title="4K频道",辽宁卫视4K
-http://58.17.134.3:8003/udp/225.0.4.115:7980
+http://denghao.net:4022/udp/239.77.0.63:5146
 
 #EXTINF:-1 group-title="4K频道",山东卫视4K
-http://58.17.134.3:8003/udp/225.0.4.106:7980
+http://denghao.net:4022/udp/239.77.0.61:5146
 
 #EXTINF:-1 group-title="4K频道",天津卫视4K
-http://58.17.134.3:8003/udp/225.0.4.118:7980
+http://denghao.net:4022/udp/239.77.0.71:5146
 
 #EXTINF:-1 group-title="4K频道",重庆卫视4K
-http://58.17.134.3:8003/udp/225.0.4.116:7980
+http://denghao.net:4022/udp/239.77.0.64:5146
 
 #EXTINF:-1 group-title="4K频道",四川卫视4K
-http://58.17.134.3:8003/udp/225.0.4.108:7980
+http://denghao.net:4022/udp/239.77.0.60:5146
 
 #EXTINF:-1 group-title="4K频道",贵州卫视4K
-http://58.17.134.3:8003/udp/225.0.4.114:7980
+http://denghao.net:4022/udp/239.77.0.62:5146
 
 #EXTINF:-1 group-title="4K频道",江西卫视4K
-http://58.17.134.3:8003/udp/225.0.4.117:7980
+http://denghao.net:4022/udp/239.77.0.71:5146
 
 #EXTINF:-1 group-title="4K频道",广东4K超高清
 http://denghao.net:4022/udp/239.77.0.244:5146
@@ -60,9 +57,6 @@ http://denghao.net:4022/udp/239.77.0.174:5146
 
 #EXTINF:-1 group-title="4K频道",CCTV16 4K
 http://denghao.net:4022/udp/239.77.0.18:5146
-
-#EXTINF:-1 group-title="4K频道",爱上4K
-http://58.17.134.3:8003/udp/225.0.4.226:7980
 
 
 
