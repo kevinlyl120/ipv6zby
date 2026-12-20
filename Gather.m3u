@@ -58,6 +58,12 @@ http://denghao.net:4022/udp/239.77.0.174:5146
 #EXTINF:-1 group-title="4K频道",CCTV16 4K
 http://denghao.net:4022/udp/239.77.0.18:5146
 
+#EXTINF:-1 group-title="体育",咪视界4K
+http://gslbserv.itv.cmvideo.cn:80/index.m3u8?3000000010000005180&channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=Y
+
+#EXTINF:-1 group-title="体育",至臻视界4K
+http://gslbserv.itv.cmvideo.cn:80/index.m3u8?3000000010000015686&channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=Y
+
 
 
 #EXTINF:-1 group-title="央视频道",CCTV1
@@ -438,9 +444,29 @@ https://cdn3.indevs.in/stream/tvb/tvbp/
 https://cdn3.indevs.in/stream/live/tvbxh/
 
 #EXTINF:-1 group-title="港澳台",TVB娱乐新闻台
+http://ktpremium.world:2095/live/80996723/20332/918425.ts
 
 #EXTINF:-1 group-title="港澳台",TVB千禧经典台
 https://cdn3.indevs.in/stream/live/tvbc/
+
+#EXTINF:-1 group-title="港澳台",Now财经台
+http://ktpremium.world:2095/live/80996723/20332/1013766.ts
+
+#EXTINF:-1 group-title="港澳台",ViuTV
+http://ktpremium.world:2095/live/80996723/20332/870528.ts
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+
+#EXTINF:-1 group-title="港澳台",ViuTVsix
+http://ktpremium.world:2095/live/80996723/20332/877042.ts
+
+#EXTINF:-1 group-title="港澳台",HOY76
+http://ktpremium.world:2095/live/80996723/20332/1029311.ts
+
+#EXTINF:-1 group-title="港澳台",Astro AOD
+http://ktpremium.world:2095/live/80996723/20332/912839.ts
+
+#EXTINF:-1 group-title="港澳台",Astro AEC
+http://ktpremium.world:2095/live/80996723/20332/25968.ts
 
 
 
